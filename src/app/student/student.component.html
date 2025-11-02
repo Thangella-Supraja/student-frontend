@@ -1,0 +1,46 @@
+<div class="card">
+  <h2>Student Details Form</h2>
+
+  <label>Student Name</label>
+  <input type="text" [(ngModel)]="studentName">
+
+  <label>Student ID</label>
+  <input type="text" [(ngModel)]="studentId">
+
+  <label>Department</label>
+  <input type="text" [(ngModel)]="department">
+
+  <button class="btn" (click)="save()">Save</button>
+
+  <p class="success" *ngIf="message">{{ message }}</p>
+</div>
+
+
+<!-- ✅ SEARCH SECTION -->
+<div class="search-box">
+  <h3>Search Student by ID</h3>
+  <input type="text" [(ngModel)]="searchId" placeholder="Enter Student ID">
+  <button class="btn" (click)="search()">Search</button>
+  <button class="btn secondary" (click)="clearSearch()">Clear</button>
+
+  <p class="error" *ngIf="notFoundMsg">{{ notFoundMsg }}</p>
+</div>
+
+
+<!-- ✅ SHOW RESULT -->
+<div class="result-card" *ngIf="searchedStudent">
+  <h3>Student Record</h3>
+
+  <table border="1">
+    <tr>
+      <th>Name</th>
+      <th>ID</th>
+      <th>Department</th>
+    </tr>
+    <tr>
+      <td>{{ searchedStudent.name }}</td>
+      <td>{{ searchedStudent.id }}</td>
+      <td>{{ searchedStudent.dept }}</td>
+    </tr>
+  </table>
+</div>

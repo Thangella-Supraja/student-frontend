@@ -1,0 +1,335 @@
+/* body {
+  font-family: Arial, sans-serif;
+}
+
+.card, .search-box, .result-card {
+  width: 450px;
+  background: #ffffff;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1a3faa;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #999;
+  outline: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #3c6ff9;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn.secondary {
+  background: #777;
+}
+
+.success {
+  text-align: center;
+  color: #0a8a45;
+  font-weight: bold;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  padding: 10px;
+} */
+
+/* 
+body {
+  background: #f1f5ff;
+  font-family: Poppins, sans-serif;
+}
+
+.card, .search-box, .result-card {
+  width: 450px;
+  background: white;
+  padding: 25px;
+  margin: 25px auto;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+  animation: slideUp 0.7s ease;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #006eff;
+  box-shadow: 0 0 8px rgba(0,114,255,0.4);
+  transform: scale(1.03);
+}
+
+.btn {
+  background: #006eff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0052c7;
+  transform: translateY(-2px);
+}
+
+.secondary {
+  background: #ff7043 !important;
+}
+
+.secondary:hover {
+  background: #e64a19 !important;
+}
+
+.success {
+  text-align: center;
+  margin-top: 12px;
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  text-align: center;
+  margin-top: 12px;
+  color: red;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background: #006eff;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Animation */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+} */
+
+
+/* Main Page Background */
+body {
+  background: #eef3ff;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+/* Form Card Styling */
+.card {
+  width: 480px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.card h2 {
+  text-align: center;
+  color: #004aad;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Labels */
+label {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+  color: #333;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #b9c6d8;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #005eff;
+  box-shadow: 0px 0px 6px rgba(0, 94, 255, 0.4);
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 11px;
+  margin-top: 18px;
+  border-radius: 8px;
+  background: #005eff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0045c5;
+  transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.secondary {
+  background: #ff7033 !important;
+}
+
+.secondary:hover {
+  background: #e04600 !important;
+}
+
+/* Success & Error Messages */
+.success {
+  text-align: center;
+  color: #008f39;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Search Section Card */
+.search-box {
+  width: 480px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* Student Result Card */
+.result-card {
+  width: 520px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background: #005eff;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #cfd9e6;
+  text-align: center;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
